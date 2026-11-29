@@ -56,6 +56,7 @@ Your contributions are always welcome!
 #### Javascript
 - [node,websql and javascript API for Holy quran](https://github.com/qzaidi/quran) : node,websql and javascript API for Holy quran http://qzaidi.github.io/quran/
 - [Pray-Times](https://github.com/abodehq/Pray-Times/tree/master/Code/v2/js) : an open-source library for calculating Muslim prayers times.
+- [official-prayer-methods](https://github.com/ahmedabdelhadyit-bit/official-prayer-methods) : prayer-time formulas fitted to the official timetables of Oman, Morocco and the UAE (within 1 minute), built on Adhan JS. Used by https://mysalattime.com
 - [Quran-CLI](https://github.com/sarfraznawaz2005/quran-cli) : Read/Recite The Holy Quran from the commandline with English translation.
 
 #### Python
