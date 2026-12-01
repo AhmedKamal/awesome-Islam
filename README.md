@@ -133,6 +133,7 @@ Your contributions are always welcome!
   - [Islamic Library](https://github.com/fekracomputers/IslamicLibraryWebsite)
   - [Muslim mate website](https://github.com/fekracomputers/MuslimMateWebsite)
   - [Al Quran Cloud](https://github.com/islamic-network/alquran.cloud)
+    - [Quran — Ilomra](https://quran.ilomra.com/) : Free Quran web app — read all 114 surahs in Arabic with Urdu and English translation, word-by-word meanings, Tafseer Ibn Kathir and audio recitation. No sign-up.
   - [Praycal](https://praycal.com) : Sync Islamic prayer times with your calendar availability
 
 ### Browser Extensions
