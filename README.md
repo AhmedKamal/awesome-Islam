@@ -54,6 +54,7 @@ Your contributions are always welcome!
 - [Ummalqura calendar](https://github.com/msarhan/ummalqura-calendar) : precise implementation for java.util.calender for Ummalqura Hijri calender which produces result as the official one  
 
 #### Javascript
+- [moustaqim](https://github.com/sampositif/moustaqim-js) : offline prayer times, qibla and Hijri date for 14,788 cities, with an MCP server and a VS Code extension. By [Moustaqim](https://moustaqim.com/).
 - [node,websql and javascript API for Holy quran](https://github.com/qzaidi/quran) : node,websql and javascript API for Holy quran http://qzaidi.github.io/quran/
 - [Pray-Times](https://github.com/abodehq/Pray-Times/tree/master/Code/v2/js) : an open-source library for calculating Muslim prayers times.
 - [Quran-CLI](https://github.com/sarfraznawaz2005/quran-cli) : Read/Recite The Holy Quran from the commandline with English translation.
@@ -85,6 +86,7 @@ Your contributions are always welcome!
 - [Random Quran Verse](https://github.com/osamabinomar/quranVerses) : Random quran verse best suitable for splash screens.
 ---
 ### Machine Learning & AI
+- [Moustaqim MCP](https://moustaqim.com/en/ai-connector/): free public MCP server (`https://moustaqim.com/mcp`) that gives Claude, ChatGPT and other AI assistants Quran verses and search, prayer times, Hijri date and Muslim names. [Source](https://github.com/sampositif/moustaqim-js).
 - [Tarteel](https://github.com/Tarteel-io/tarteel-ml): Developing the next generation of AI powered Muslim Apps
 ---
 ### Mobile Apps
