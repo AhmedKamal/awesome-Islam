@@ -166,6 +166,7 @@ Your contributions are always welcome!
 - [PDF Quran](https://github.com/abodehq/QuranPDF) : PDF version for Quran in different languages
 - [Hisn Al muslim json](https://github.com/rn0x/hisn_almuslim_json) : book Hisn Al muslim File Json 
 - [Names Of Allah json](https://github.com/rn0x/Names_Of_Allah_Json) : Names Of Allah File Json
+- [islamic-data-json](https://github.com/AhmedElaaserAI/islamic-data-json) : All-in-one UTF-8 JSON & jsDelivr CDN dataset with 6 Arabic Quran Tafsirs (full + per-surah), 56 verified Ayah-by-Ayah Audio Reciters, 604 Madinah Mushaf PNG pages, and Hisn al-Muslim Adhkar.
 
 #### Sound
 
