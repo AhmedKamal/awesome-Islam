@@ -28,6 +28,7 @@ Khatmah will help you keep reading your quranic werd every day easily.
 Khatmah will help you keep reading your quranic werd every day easily.
 - [Wazaker - Daily Aya](https://play.google.com/store/apps/details?id=com.wazakerdailyaya)
 Get a message from The Holy Quran every day in a new and simple way.
+- [Tasmee](https://play.google.com/store/apps/details?id=com.sanabelapps.tasmee) : Quran memorization (hifz) and revision app. Recite from memory on the Mushaf page and each word appears as you say it correctly; mistakes are marked in place. Recitation checking runs offline on the phone. Also includes a hifz plan, a repeater and weak-spot review.
 
 #### Windows Phone
 - [Hijri Calendar](https://www.microsoft.com/en-us/store/apps/hijri-calendar/9wzdncrfhxtl) : Hijri Calendar provides you with a calendar showing the current Hijri date, updates the app's live tile and reminds you of important islamic events.
