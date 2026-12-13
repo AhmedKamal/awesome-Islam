@@ -134,6 +134,7 @@ Your contributions are always welcome!
   - [Muslim mate website](https://github.com/fekracomputers/MuslimMateWebsite)
   - [Al Quran Cloud](https://github.com/islamic-network/alquran.cloud)
   - [Praycal](https://praycal.com) : Sync Islamic prayer times with your calendar availability
+  - [Islamic TV OS](https://github.com/Islamicdevcoder/islamic-tv-os) : A 100% local, open-source Islamic Smart TV launcher and standalone web dashboard in 15 languages featuring offline prayer times & Adhan, a 604-page Mushaf, a 10-book reading library, and customizable audio/TV streams. https://islamicdevcoder.github.io/islamic-tv-os/?demo=1
 
 ### Browser Extensions
 - [Prayer Times Extension](https://github.com/mohamedmansour/prayer-times-extension)
