@@ -86,6 +86,7 @@ Your contributions are always welcome!
 ---
 ### Machine Learning & AI
 - [Tarteel](https://github.com/Tarteel-io/tarteel-ml): Developing the next generation of AI powered Muslim Apps
+- [IsHalal MCP](https://github.com/thecyberspark/ishalal-mcp): Free MCP server for halal checks on food products, ingredients, E-numbers and UK restaurants, following the school of thought the user chooses. [Preview](https://is-halal.com)
 ---
 ### Mobile Apps
 
