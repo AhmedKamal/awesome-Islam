@@ -104,6 +104,7 @@ Your contributions are always welcome!
 ##### Prayer time and hijri date
 - [Hijri Calendar](https://github.com/abodehq/Hijri-Calendar) : Hijri Calendar [app](https://play.google.com/store/apps/details?id=com.mos7af.hijri) for android
 - [Muslim Mate](https://github.com/fekracomputers/MuslimMateAndroid) : Praying times, Quibla, Mosques and halal restaurant around you, date conversion from Hijri to Gregorian and vice versa.
+- [Afnon](https://github.com/egyjs/afnon-android-tv-launcher) : an ad-free Android TV launcher built around prayer times, with adhan voices, Quran radio and a Ramadan mode. Installs from your phone, no accounts or tracking.
 
 ##### Athkar
 - [HisnulMuslim](https://github.com/khalid-hussain/HisnulMuslim) : an Android app which include all the dua from Hisnul Muslim.
