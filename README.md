@@ -86,6 +86,7 @@ Your contributions are always welcome!
 ---
 ### Machine Learning & AI
 - [Tarteel](https://github.com/Tarteel-io/tarteel-ml): Developing the next generation of AI powered Muslim Apps
+- [Criterion](https://github.com/BalajSaleem/criterion): Open-source AI assistant that answers questions about Islam and shows the Quran, hadith and tafsir behind each answer. Includes an MCP server for Quran and hadith search. https://criterion.life
 ---
 ### Mobile Apps
 
